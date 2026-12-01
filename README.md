@@ -1,4 +1,4 @@
-# Jihoon Lee
+# Jihun Lee
 
 I build data, AI, and cloud services that turn real-world business problems into working systems.
 
