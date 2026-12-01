@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/한국어-0A66C2?style=for-the-badge" alt="한국어"></a>
+  <a href="README_en.md"><img src="https://img.shields.io/badge/English-6E7781?style=for-the-badge" alt="English"></a>
+</p>
+
 # Jihun Lee
 
 데이터 흐름부터 API, 데이터베이스, 실행 환경까지 연결해 실제로 동작하는 서비스를 만듭니다.
