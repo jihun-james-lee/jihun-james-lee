@@ -70,4 +70,4 @@ FAB 운영 이벤트와 공정·품질 예측 결과를 연결하고, 인시던�
 
 ## Contact
 
-- Email: coutinho1537@gmail.com
+- Email: halley99@naver.com
